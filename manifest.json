@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Hello World Sidebar",
+  "version": "1.0",
+  "description": "一个简单的Chrome扩展，点击后在右侧显示Hello World侧边栏",
+  
+  "permissions": [
+    "sidePanel",
+    "activeTab"
+  ],
+  
+  "background": {
+    "service_worker": "background.js"
+  },
+  
+  "action": {
+    "default_title": "打开Hello World侧边栏"
+  },
+  
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
